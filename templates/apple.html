@@ -1,0 +1,18 @@
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static',filename='styles.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <button onclick="appleEquiry()">Apple Inc Enquiry</button>
+        <script>
+            function appleEquiry(){
+                window.open("https://3f349af85fdcc31d18.gradio.live","_blank");
+            }
+        </script>
+        <form action="/main" method="post">
+            <input type = "submit" value = "Main">
+        </form>
+    </div>
+</body>
